@@ -72,6 +72,10 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:0 34px;margin:0}dt{color:#ff5
 
 @media(max-width:700px){body:not(.show,.clean) #views{opacity:1!important;pointer-events:auto!important}}
 @media(prefers-reduced-motion:reduce){#h,#b,#z,#logo,.side{transition-duration:.01s!important;transition-delay:0s!important}}
+body.first #prev{opacity:0;visibility:hidden;pointer-events:none}
+#prev{transition:opacity .5s,visibility .5s}
+#home{position:fixed;z-index:6;right:calc(var(--m) - 8px);top:max(8px,1.6vh);width:46px;height:46px;--i:clamp(21px,1.35vw,31px);display:grid;place-items:center;padding:0;border:0;background:none;color:inherit;cursor:pointer;opacity:.92;transition:opacity .5s,visibility .5s}
+#home svg{filter:drop-shadow(0 0 2px rgba(0,0,0,.9)) drop-shadow(0 0 7px rgba(0,0,0,.55))}#tools{right:calc(var(--m) + 38px);transition:right .5s,opacity .5s}body.first #tools{right:calc(var(--m) - 8px)}body.first #home,body.clean #home{opacity:0;visibility:hidden}
 </style>
 </head>
 <body>
@@ -84,11 +88,12 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:0 34px;margin:0}dt{color:#ff5
 <div id="nav"><button id="prev" data-i="prev" title="上一個場景" aria-label="Previous scene"></button><div id="tl"><canvas id="wing" tabindex="0" role="slider" aria-label="Scene" aria-valuemin="1" aria-valuemax="16"></canvas><div id="secs"></div><div id="tip"></div></div><button id="next" data-i="next" title="下一個場景" aria-label="Next scene"></button></div>
 <button id="sw" role="switch" aria-checked="false" aria-label="Glide or Beat"><span data-s="glide" data-i="glide" data-t="Glide" title="Glide 自動駕駛"></span><span data-s="beat" data-i="beat" data-t="Beat" title="Beat 主動駕駛"></span></button>
 <div class="side" id="views"></div>
+<button id="home" data-i="home" title="回到首頁" aria-label="Back to the start"></button>
 <div class="side" id="tools"><button id="auto" aria-pressed="false" data-i="play pause" title="自動播放" aria-label="Auto play"></button><button id="snd" aria-pressed="false" data-i="off on" title="聲音" aria-label="Sound"></button><button id="full" aria-pressed="false" data-i="full exit" title="全螢幕" aria-label="Full screen"></button><button id="info" data-i="help" title="操作說明" aria-label="Help"></button></div>
 <div id="toast" role="status"></div><div id="mode" class="zh" lang="zh-Hant" role="status"></div>
 <div id="load"><img src="logo.png" alt=""><div><span id="bar"></span></div></div>
 <dialog id="dlg"><h2 data-t="Controls" aria-label="Controls"></h2>
-<dl class="touch"><dt>單指拖曳</dt><dd>轉動車子</dd><dt>雙指縮放</dt><dd>拉近、拉遠</dd><dt>下方箭頭</dt><dd>上一個、下一個場景；點刻度或段落名稱直接跳過去</dd><dt>右側圖示</dt><dd>直接看各個部位</dd><dt>Glide / Beat</dt><dd>右下切換兩種狀態</dd><dt>扶手</dt><dd>沿著扶手滑動，調音樂、溫度和燈光</dd><dt>駕駛視角</dt><dd>Beat 時左右拖曳轉方向盤，往上加速、往下煞車</dd><dt>自動播放</dt><dd>右上播放鍵，Glide、Beat 各一輪</dd></dl>
+<dl class="touch"><dt>單指拖曳</dt><dd>轉動車子</dd><dt>雙指縮放</dt><dd>拉近、拉遠</dd><dt>下方箭頭</dt><dd>上一個、下一個場景；點刻度或段落名稱直接跳過去</dd><dt>右側圖示</dt><dd>直接看各個部位</dd><dt>Glide / Beat</dt><dd>右下切換兩種狀態</dd><dt>扶手</dt><dd>點圖示選音樂、溫度或燈光，滑動調整，再點一次開關</dd><dt>駕駛視角</dt><dd>Beat 時左右拖曳轉方向盤，往上加速、往下煞車</dd><dt>自動播放</dt><dd>右上播放鍵，Glide、Beat 各一輪</dd></dl>
 <dl class="keys"><dt>→ ←</dt><dd>下一個、上一個場景，簡報筆也可以</dd><dt>空白鍵</dt><dd>切換 Glide / Beat</dd><dt>1 到 8</dt><dd>整車、座艙、駕駛視角、方向盤螢幕、中央骨架、陀飛輪、扶手、後置物區</dd><dt>0</dt><dd>自動播放，Glide、Beat 各一輪</dd><dt>滑鼠</dt><dd>拖曳轉動，滾輪拉近</dd><dt>駕駛視角</dt><dd>Beat 時按住方向鍵或 WASD 開車，輕點 ← → 換場景</dd><dt>H F M P</dt><dd>隱藏介面、全螢幕、聲音、自動播放</dd></dl>
 <p id="ver"></p><p>顏色變化、道路、車速與接手過程是發表用的情境展示。Beat 時方向盤後移 100 mm 為提案，尚未定案。</p>
 <button id="close" style="min-height:44px;padding:0 14px">關閉</button></dialog>
