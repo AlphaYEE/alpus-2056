@@ -1,1 +1,1 @@
-window.ALPUS_MODELS={exterior:"exterior_04s.json",interior:"interior_04s.json",mb:{"exterior_04s.json":4.43,"interior_04s.json":16.89},view:"view_04s.json",note:"Body: alpus 3.blend. Cabin: LowerClaude_04s.3dm. 26 Dec 2026."};
+window.ALPUS_MODELS={exterior:"exterior_04s.json",interior:"interior_04s.json",mb:{"exterior_04s.json":4.43,"interior_04s.json":16.89},view:"view_04s.json",note:""};
