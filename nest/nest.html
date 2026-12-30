@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>ALPUS 2056</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:default;user-select:none}
+#v{position:fixed;inset:0;width:100%;height:100%;opacity:0;transition:opacity .55s ease;touch-action:none;outline:0}
+#n{position:fixed;left:max(26px,2.4vw);bottom:max(26px,2.6vw);color:#dedbdc;opacity:0;transition:opacity .55s ease;pointer-events:none}
+.ty{display:block;height:var(--h);width:calc(var(--h)*var(--r));fill:currentColor;overflow:visible;--h:clamp(15px,1.25vw,26px)}
+#b{position:fixed;left:50%;bottom:max(16px,2vh);transform:translateX(-50%);display:flex;align-items:center;gap:6px;color:#dedbdc}
+button{appearance:none;border:0;background:none;color:inherit;padding:0;cursor:pointer;display:grid;place-items:center;-webkit-tap-highlight-color:transparent;touch-action:manipulation;outline-offset:-4px}
+.r{width:54px;height:54px;border-radius:50%;background:#2a2829;transition:background .3s,transform .2s;margin:0 8px}.r:hover{background:#3b3839}.r:active{transform:scale(.93)}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+#s{display:flex;justify-content:center;width:264px;height:54px;transition:opacity .45s ease;opacity:0}#s button{width:44px;height:54px}#s i{display:block;width:20px;height:20px;border-radius:50%;box-shadow:0 0 0 1px #6b6768;transition:box-shadow .3s,transform .3s}#s .now i{box-shadow:0 0 0 3px #000,0 0 0 4.5px #dedbdc;transform:scale(.92)}
+#x{position:fixed;right:max(14px,1.4vw);top:max(12px,1.6vh);width:54px;height:54px;color:#dedbdc}#x .ic{width:27px;height:27px}
+@media(max-width:700px){#n{bottom:86px;left:0;right:0}#n .ty{margin:0 auto}#s{width:192px}#s button{width:32px}.r{margin:0 2px}}
+#l{position:fixed;left:50%;top:50%;width:min(240px,40vw);height:2px;margin-left:calc(min(240px,40vw)/-2);background:#242223;opacity:0;transition:opacity .4s}#l i{display:block;height:100%;background:#e5102d;transform:scaleX(0);transform-origin:left;transition:transform .2s linear}
+@media(max-height:520px){#n{bottom:auto;top:28px;left:28px;right:auto}}
+.on{opacity:1!important}</style></head><body><canvas id="v" tabindex="0"></canvas><div id="n"></div><div id="l"><i></i></div><div id="b"><button class="r" id="p" aria-label="Previous car"></button><div id="s"></div><button class="r" id="q" aria-label="Next car"></button></div><button id="x" aria-label="Back"></button><script src="nest.js"></script></body></html>
